@@ -4,4 +4,5 @@ Welcome to the pokedex-api wiki!
 
 ### registration
 
-- [create an account](https://github.com/bukinoshita/pokedex-api/wiki/Create-an-account)
+- [create an account](https://github.com/bukinoshita/pokedex-api/wiki/create-an-account)
+- [confirm account](https://github.com/bukinoshita/pokedex-api/wiki/confirm-account)
